@@ -1,0 +1,17 @@
+P:\ASP .net\Clean-Architecture\Clean-Architecture.Application\bin\Debug\net9.0\Clean-Architecture.Application.deps.json
+P:\ASP .net\Clean-Architecture\Clean-Architecture.Application\bin\Debug\net9.0\Clean-Architecture.Application.dll
+P:\ASP .net\Clean-Architecture\Clean-Architecture.Application\bin\Debug\net9.0\Clean-Architecture.Application.pdb
+P:\ASP .net\Clean-Architecture\Clean-Architecture.Application\bin\Debug\net9.0\Clean-Architecture.Domain.dll
+P:\ASP .net\Clean-Architecture\Clean-Architecture.Application\bin\Debug\net9.0\Clean-Architecture.Domain.pdb
+P:\ASP .net\Clean-Architecture\Clean-Architecture.Application\obj\Debug\net9.0\Clean-Architecture.Application.csproj.AssemblyReference.cache
+P:\ASP .net\Clean-Architecture\Clean-Architecture.Application\obj\Debug\net9.0\Clean-Architecture.Application.GeneratedMSBuildEditorConfig.editorconfig
+P:\ASP .net\Clean-Architecture\Clean-Architecture.Application\obj\Debug\net9.0\Clean-Architecture.Application.AssemblyInfoInputs.cache
+P:\ASP .net\Clean-Architecture\Clean-Architecture.Application\obj\Debug\net9.0\Clean-Architecture.Application.AssemblyInfo.cs
+P:\ASP .net\Clean-Architecture\Clean-Architecture.Application\obj\Debug\net9.0\Clean-Architecture.Application.csproj.CoreCompileInputs.cache
+P:\ASP .net\Clean-Architecture\Clean-Architecture.Application\obj\Debug\net9.0\Clean-Ar.BCB8C24B.Up2Date
+P:\ASP .net\Clean-Architecture\Clean-Architecture.Application\obj\Debug\net9.0\Clean-Architecture.Application.dll
+P:\ASP .net\Clean-Architecture\Clean-Architecture.Application\obj\Debug\net9.0\refint\Clean-Architecture.Application.dll
+P:\ASP .net\Clean-Architecture\Clean-Architecture.Application\obj\Debug\net9.0\Clean-Architecture.Application.pdb
+P:\ASP .net\Clean-Architecture\Clean-Architecture.Application\obj\Debug\net9.0\ref\Clean-Architecture.Application.dll
+P:\ASP .net\Clean-Architecture\Clean-Architecture.Application\bin\Debug\net9.0\Clean-Architecture.Contracts.dll
+P:\ASP .net\Clean-Architecture\Clean-Architecture.Application\bin\Debug\net9.0\Clean-Architecture.Contracts.pdb

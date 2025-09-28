@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "AI8A7uQMKWk=",
+  "success": true,
+  "projectFilePath": "P:\\ASP .net\\Clean-Architecture\\Clean-Architecture.Config\\Clean-Architecture.Config.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Matin\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\9.0.9\\microsoft.extensions.dependencyinjection.abstractions.9.0.9.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,15 @@
+P:\ASP .net\Clean-Architecture\Clean-Architecture.Contracts\bin\Debug\net9.0\Clean-Architecture.Contracts.deps.json
+P:\ASP .net\Clean-Architecture\Clean-Architecture.Contracts\bin\Debug\net9.0\Clean-Architecture.Contracts.dll
+P:\ASP .net\Clean-Architecture\Clean-Architecture.Contracts\bin\Debug\net9.0\Clean-Architecture.Contracts.pdb
+P:\ASP .net\Clean-Architecture\Clean-Architecture.Contracts\bin\Debug\net9.0\Clean-Architecture.Domain.dll
+P:\ASP .net\Clean-Architecture\Clean-Architecture.Contracts\bin\Debug\net9.0\Clean-Architecture.Domain.pdb
+P:\ASP .net\Clean-Architecture\Clean-Architecture.Contracts\obj\Debug\net9.0\Clean-Architecture.Contracts.csproj.AssemblyReference.cache
+P:\ASP .net\Clean-Architecture\Clean-Architecture.Contracts\obj\Debug\net9.0\Clean-Architecture.Contracts.GeneratedMSBuildEditorConfig.editorconfig
+P:\ASP .net\Clean-Architecture\Clean-Architecture.Contracts\obj\Debug\net9.0\Clean-Architecture.Contracts.AssemblyInfoInputs.cache
+P:\ASP .net\Clean-Architecture\Clean-Architecture.Contracts\obj\Debug\net9.0\Clean-Architecture.Contracts.AssemblyInfo.cs
+P:\ASP .net\Clean-Architecture\Clean-Architecture.Contracts\obj\Debug\net9.0\Clean-Architecture.Contracts.csproj.CoreCompileInputs.cache
+P:\ASP .net\Clean-Architecture\Clean-Architecture.Contracts\obj\Debug\net9.0\Clean-Ar.BD67A3F6.Up2Date
+P:\ASP .net\Clean-Architecture\Clean-Architecture.Contracts\obj\Debug\net9.0\Clean-Architecture.Contracts.dll
+P:\ASP .net\Clean-Architecture\Clean-Architecture.Contracts\obj\Debug\net9.0\refint\Clean-Architecture.Contracts.dll
+P:\ASP .net\Clean-Architecture\Clean-Architecture.Contracts\obj\Debug\net9.0\Clean-Architecture.Contracts.pdb
+P:\ASP .net\Clean-Architecture\Clean-Architecture.Contracts\obj\Debug\net9.0\ref\Clean-Architecture.Contracts.dll

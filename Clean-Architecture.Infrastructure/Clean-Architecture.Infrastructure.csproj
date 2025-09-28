@@ -1,0 +1,21 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <RootNamespace>Clean_Architecture.Infrastructure</RootNamespace>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Folder Include="Persistent.EF\" />
+    <Folder Include="Persistent.Memory\Products\" />
+    <Folder Include="Persistent.Memory\Orders\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Clean-Architecture.Contracts\Clean-Architecture.Contracts.csproj" />
+    <ProjectReference Include="..\Clean-Architecture.Domain\Clean-Architecture.Domain.csproj" />
+  </ItemGroup>
+
+</Project>

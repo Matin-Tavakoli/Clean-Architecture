@@ -1,0 +1,37 @@
+{
+  "openapi": "3.0.4",
+  "info": {
+    "title": "My API",
+    "description": "Sample ASP.NET Core Web API with Swagger",
+    "version": "v1"
+  },
+  "paths": {
+    "/api/Order": {
+      "get": {
+        "tags": [
+          "Order"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "securitySchemes": {
+      "Bearer": {
+        "type": "http",
+        "description": "توکن را به صورت: Bearer {token} وارد کنید",
+        "scheme": "bearer",
+        "bearerFormat": "JWT"
+      }
+    }
+  },
+  "security": [
+    {
+      "Bearer": [ ]
+    }
+  ]
+}

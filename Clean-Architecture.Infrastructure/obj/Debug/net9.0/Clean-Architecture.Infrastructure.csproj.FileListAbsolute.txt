@@ -1,0 +1,17 @@
+P:\ASP .net\Clean-Architecture\Clean-Architecture.Infrastructure\bin\Debug\net9.0\Clean-Architecture.Infrastructure.deps.json
+P:\ASP .net\Clean-Architecture\Clean-Architecture.Infrastructure\bin\Debug\net9.0\Clean-Architecture.Infrastructure.dll
+P:\ASP .net\Clean-Architecture\Clean-Architecture.Infrastructure\bin\Debug\net9.0\Clean-Architecture.Infrastructure.pdb
+P:\ASP .net\Clean-Architecture\Clean-Architecture.Infrastructure\bin\Debug\net9.0\Clean-Architecture.Domain.dll
+P:\ASP .net\Clean-Architecture\Clean-Architecture.Infrastructure\bin\Debug\net9.0\Clean-Architecture.Domain.pdb
+P:\ASP .net\Clean-Architecture\Clean-Architecture.Infrastructure\obj\Debug\net9.0\Clean-Architecture.Infrastructure.csproj.AssemblyReference.cache
+P:\ASP .net\Clean-Architecture\Clean-Architecture.Infrastructure\obj\Debug\net9.0\Clean-Architecture.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+P:\ASP .net\Clean-Architecture\Clean-Architecture.Infrastructure\obj\Debug\net9.0\Clean-Architecture.Infrastructure.AssemblyInfoInputs.cache
+P:\ASP .net\Clean-Architecture\Clean-Architecture.Infrastructure\obj\Debug\net9.0\Clean-Architecture.Infrastructure.AssemblyInfo.cs
+P:\ASP .net\Clean-Architecture\Clean-Architecture.Infrastructure\obj\Debug\net9.0\Clean-Architecture.Infrastructure.csproj.CoreCompileInputs.cache
+P:\ASP .net\Clean-Architecture\Clean-Architecture.Infrastructure\obj\Debug\net9.0\Clean-Ar.97F6E3D9.Up2Date
+P:\ASP .net\Clean-Architecture\Clean-Architecture.Infrastructure\obj\Debug\net9.0\Clean-Architecture.Infrastructure.dll
+P:\ASP .net\Clean-Architecture\Clean-Architecture.Infrastructure\obj\Debug\net9.0\refint\Clean-Architecture.Infrastructure.dll
+P:\ASP .net\Clean-Architecture\Clean-Architecture.Infrastructure\obj\Debug\net9.0\Clean-Architecture.Infrastructure.pdb
+P:\ASP .net\Clean-Architecture\Clean-Architecture.Infrastructure\obj\Debug\net9.0\ref\Clean-Architecture.Infrastructure.dll
+P:\ASP .net\Clean-Architecture\Clean-Architecture.Infrastructure\bin\Debug\net9.0\Clean-Architecture.Contracts.dll
+P:\ASP .net\Clean-Architecture\Clean-Architecture.Infrastructure\bin\Debug\net9.0\Clean-Architecture.Contracts.pdb

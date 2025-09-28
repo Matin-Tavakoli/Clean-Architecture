@@ -1,0 +1,11 @@
+P:\ASP .net\Clean-Architecture\Clean-Architecture.Domain\bin\Debug\net9.0\Clean-Architecture.Domain.deps.json
+P:\ASP .net\Clean-Architecture\Clean-Architecture.Domain\bin\Debug\net9.0\Clean-Architecture.Domain.dll
+P:\ASP .net\Clean-Architecture\Clean-Architecture.Domain\bin\Debug\net9.0\Clean-Architecture.Domain.pdb
+P:\ASP .net\Clean-Architecture\Clean-Architecture.Domain\obj\Debug\net9.0\Clean-Architecture.Domain.GeneratedMSBuildEditorConfig.editorconfig
+P:\ASP .net\Clean-Architecture\Clean-Architecture.Domain\obj\Debug\net9.0\Clean-Architecture.Domain.AssemblyInfoInputs.cache
+P:\ASP .net\Clean-Architecture\Clean-Architecture.Domain\obj\Debug\net9.0\Clean-Architecture.Domain.AssemblyInfo.cs
+P:\ASP .net\Clean-Architecture\Clean-Architecture.Domain\obj\Debug\net9.0\Clean-Architecture.Domain.csproj.CoreCompileInputs.cache
+P:\ASP .net\Clean-Architecture\Clean-Architecture.Domain\obj\Debug\net9.0\Clean-Architecture.Domain.dll
+P:\ASP .net\Clean-Architecture\Clean-Architecture.Domain\obj\Debug\net9.0\refint\Clean-Architecture.Domain.dll
+P:\ASP .net\Clean-Architecture\Clean-Architecture.Domain\obj\Debug\net9.0\Clean-Architecture.Domain.pdb
+P:\ASP .net\Clean-Architecture\Clean-Architecture.Domain\obj\Debug\net9.0\ref\Clean-Architecture.Domain.dll
